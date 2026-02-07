@@ -2,7 +2,9 @@
 **Khoa Thanh Vo**
 ## Bare-Metal Environment used
 **https://github.com/dougsummerville/Bare-Metal-Raspberry-Pi-Pico-2**
-Embedded System Design – Final Project
+
+## DEMO
+**https://drive.google.com/file/d/1sEv8G_fBymWMPI2n0z_C6iVfGqjhdUtn/view?usp=sharing**
 
 ## Overview
 This project implements a **radar-like object detection system** using an ultrasonic sensor mounted on a servo motor. The system scans its surroundings and detects objects within a predefined range, providing real-time visual feedback via an LED.
