@@ -1,1 +1,3 @@
 # Bare-Metal-Radar-like-Object-Detection-System
+# GOAL
+Design and implement a radar-like scanning system that uses an ultrasonic sensor attached to a servo motor to detect objects within its surroundings. The system must operate in 2 different modes - Automatic and Manual - with the mode selected by a switch. In automatic mode, the servo should sweep across a predetermined angle range without the user's interference. In manual mode, the user should be able to control the servo’s position directly using a rotary encoder. The system should update distance recorded from the ultrasonic sensor in real time. If the ultrasound sensor detects any object in a given range, an LED is lit up indicating a foreign body is detected.
